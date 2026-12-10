@@ -1,20 +1,14 @@
 {
   "dealership": "Jenner Chevrolet Buick Gmc Ltd",
-  "generated_at": "2026-11-18T19:28:37",
-  "vehicle_count": 61,
+  "generated_at": "2026-12-10T12:17:03",
+  "vehicle_count": 65,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2012 Chevrolet Orlando FWD",
-      "vin": "KL77P2EM2CK562974",
-      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/2ddbab2706af.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2018 Audi Q3 AWD",
-      "vin": "WA1JCCFS4JR019731",
-      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/4c9cc2cdfdc5.html",
+      "name": "Used2017 BMW X1 AWD",
+      "vin": "WBXHT3C31H5F77416",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/0099ab1bae69.html",
       "condition": "used"
     },
     {
@@ -30,27 +24,33 @@
       "condition": "used"
     },
     {
+      "name": "Used2019 Buick Envision AWD",
+      "vin": "LRBFX4SX7KD030162",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/3f94f33b399c.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2019 GMC Terrain AWD",
       "vin": "3GKALVEX2KL136588",
       "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/c784d8b4a158.html",
       "condition": "used"
     },
     {
+      "name": "Used2019 Ram 1500 4x4",
+      "vin": "1C6SRFLT4KN551651",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/738f8dee4b60.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2020 Buick Encore GX AWD",
+      "vin": "KL4MMESL0LB097696",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/0b4026768dba.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2020 Chevrolet Bolt EV FWD",
       "vin": "1G1FY6S0XL4124737",
       "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/ca32ae4207cb.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020 Honda HR-V AWD",
-      "vin": "3CZRU6H95LM108207",
-      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/60a601a17996.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020 Ram 1500 4x4",
-      "vin": "1C6SRFLT1LN412269",
-      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/1749ab271064.html",
       "condition": "used"
     },
     {
@@ -61,8 +61,14 @@
     },
     {
       "name": "Used2021 Chevrolet Colorado 4x4",
-      "vin": "1GCRTEEN4M1111943",
-      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/2b40a01f8ab1.html",
+      "vin": "1GCHTBEAXM1212850",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/9832d15e027a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2021 Ford F-150 4x4",
+      "vin": "1FTEX1EP2MFA00694",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/2f399edafb90.html",
       "condition": "used"
     },
     {
@@ -84,6 +90,12 @@
       "condition": "used"
     },
     {
+      "name": "Used2022 GMC Canyon 4x4",
+      "vin": "1GTG6FEN2N1291705",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/d3c7f2602328.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2022 Jeep Compass 4x4",
       "vin": "3C4NJDDB6NT156592",
       "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/12b14b4d324a.html",
@@ -99,6 +111,12 @@
       "name": "Used2023 Chevrolet Bolt EV FWD",
       "vin": "1G1FW6S0XP4138536",
       "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/7b7f180668e7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023 Chevrolet Bolt EV FWD",
+      "vin": "1G1FW6S04P4183228",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/cd8f97084ca4.html",
       "condition": "used"
     },
     {
@@ -183,6 +201,12 @@
       "name": "Used2025 Kia Seltos AWD",
       "vin": "KNDETCA7XS7782845",
       "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/9410d3ee7518.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026 Chevrolet Colorado 4x4",
+      "vin": "1GCPTDEK5T1127350",
+      "url": "https://willyml1979-dotcom.github.io/jenner-chevrolet-buick-gmc-ltd-mirror/used/f622901341be.html",
       "condition": "used"
     },
     {
